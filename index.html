@@ -261,12 +261,12 @@
     const STORAGE_KEY = 'rifa_illumi_states_v1';
     const CART_KEY = 'rifa_illumi_cart_v1';
     const ADMIN_KEY_STORAGE = 'rifa_illumi_admin_ok_v1';
-    // Cambia este PIN antes de publicar si quieres mayor seguridad (solo bloquea el botón en UI, no es cifrado de servidor)
+   
     const ORGANIZER_PIN = '1501';
-    // Opcional: pega aquí la URL RAW de un states.json (por ejemplo en GitHub o JSONBin) para actualizar en segundos
+
     const REMOTE_STATES_URL = '';
 
-    const INITIAL_STATES = {"333": "pagada", "295" : "pagada", "117": "pagada" "193": "reservada", "122": "reservada"};
+    const INITIAL_STATES = {"333": "pagada", "295" : "pagada", "117": "pagada", "193": "reservada", "122": "reservada"};
     let states = { ...INITIAL_STATES, ...JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') };
     let cart = new Set(JSON.parse(localStorage.getItem(CART_KEY) || '[]'));
     let isAdmin = localStorage.getItem(ADMIN_KEY_STORAGE) === '1';
