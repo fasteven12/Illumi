@@ -266,7 +266,7 @@
     // Opcional: pega aquí la URL RAW de un states.json (por ejemplo en GitHub o JSONBin) para actualizar en segundos
     const REMOTE_STATES_URL = '';
 
-    const INITIAL_STATES = {};
+    const INITIAL_STATES = {"333": "pagada", "295" : "pagada", "117": "pagada"};
     let states = { ...INITIAL_STATES, ...JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') };
     let cart = new Set(JSON.parse(localStorage.getItem(CART_KEY) || '[]'));
     let isAdmin = localStorage.getItem(ADMIN_KEY_STORAGE) === '1';
