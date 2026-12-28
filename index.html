@@ -266,7 +266,7 @@
 
     const REMOTE_STATES_URL = '';
 
-    const INITIAL_STATES = {"333": "pagada", "295" : "pagada", "117": "pagada", "193": "reservada", "122": "reservada", "146": "pagada", "11": "pagada","13": "reservada","20":"reservada","105": "pagada","10":"reservada","16":"pagada","110":"pagada","237":"pagada","325":"pagada","42": "pagada","271": "pagada","313": "reservada","138": "reservada","238":"pagada","7":"pagada","69":"pagada","127":"pagada","29":"pagada","21":"reservada","56":"reservada","272":"pagada"};
+    const INITIAL_STATES = {"333": "pagada", "295" : "pagada", "117": "pagada", "193": "reservada", "122": "reservada", "146": "pagada", "11": "pagada","13": "reservada","20":"reservada","105": "pagada","10":"reservada","16":"pagada","110":"pagada","237":"pagada","325":"pagada","42": "pagada","271": "pagada","313": "reservada","138": "reservada","238":"pagada","7":"pagada","69":"pagada","127":"pagada","29":"pagada","21":"reservada","56":"reservada","272":"pagada","1":"pendiente"};
     let states = { ...INITIAL_STATES, ...JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') };
     let cart = new Set(JSON.parse(localStorage.getItem(CART_KEY) || '[]'));
     let isAdmin = localStorage.getItem(ADMIN_KEY_STORAGE) === '1';
